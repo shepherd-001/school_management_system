@@ -1,3 +1,6 @@
 spring:
   application:
     name: demo
+
+app:
+  url: http://localhost:5007/api/v1/students

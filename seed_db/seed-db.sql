@@ -71,7 +71,7 @@ VALUES
 -- end academics
 
 --start student
-('Students', 'students_parent', 'students.svg', NULL, 4, 'menu-screen', NULL),
+('Students', 'students_parent', 'students.svg', NULL, 4, 'menu-screen', NULL),-d
 ('Student List', 'students', NULL, 'students_parent', 1, 'menu-screen', NULL),
 ('Add Student', 'students/add', NULL, 'students_parent', 2, 'menu-screen', NULL),
 ('View Student', 'students/:id', NULL, 'students_parent', NULL, 'screen', NULL),

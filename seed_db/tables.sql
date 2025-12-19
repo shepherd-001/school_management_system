@@ -174,7 +174,6 @@ CREATE TABLE user_leave_policy (
     UNIQUE (user_id, leave_policy_id)
 );
 
-
 -- functions
 DROP FUNCTION IF EXISTS staff_add_update(JSONB);
 CREATE OR REPLACE FUNCTION public.staff_add_update(data jsonb)
